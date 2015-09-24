@@ -1,7 +1,7 @@
 More detailed API Help [here](http://www.mithril.com.au/android/doc)
 
 **ActivityResultFacade**
-  * [setResultBoolean](#setResultBoolean)
+  * [setResultBoolean](#setresultboolean)
   * [setResultBooleanArray](#setResultBooleanArray)
   * [setResultByte](#setResultByte)
   * [setResultByteArray](#setResultByteArray)
