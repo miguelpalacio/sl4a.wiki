@@ -1,7 +1,7 @@
 More detailed API Help [here](http://www.mithril.com.au/android/doc)
 
 **ActivityResultFacade**
-  * [setResultBoolean](#setResultBoolean)
+  * [setResultBoolean][setResultBoolean]
   * [setResultBooleanArray](#setResultBooleanArray)
   * [setResultByte](#setResultByte)
   * [setResultByteArray](#setResultByteArray)
@@ -1994,6 +1994,7 @@ setMediaVolume(
 Sets the media volume.
 ```
 
+[setResultBoolean]:
 ### <sub>setResultBoolean</sub> ###
 ```
 setResultBoolean(
