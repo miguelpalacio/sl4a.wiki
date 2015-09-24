@@ -128,7 +128,7 @@ _(Requires API Level 5)_
   * [stopEventDispatcher](#stopeventdispatcher)
   * [waitForEvent](#waitforevent)
 
-## LocationFacade ## 
+## LocationFacade ##
   * [geocode](#geocode)
   * [getLastKnownLocation](#getlastknownlocation)
   * [locationProviderEnabled](#locationproviderenabled)
