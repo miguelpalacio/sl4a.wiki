@@ -2,6 +2,7 @@ More detailed API Help [here](http://www.mithril.com.au/android/doc)
 
 __Available facades__:
 * [ActivityResultFacade](#activityresultfacade)
+* [AndroidFacade](#androidfacade)
 * [ApplicationManagerFacade](#applicationmanagerfacade)
 * [BatteryManagerFacade](#batterymanagerfacade)
 * [BluetoothFacade](#bluetoothfacade)
