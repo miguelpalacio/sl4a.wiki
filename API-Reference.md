@@ -1,5 +1,31 @@
 More detailed API Help [here](http://www.mithril.com.au/android/doc)
 
+__Available facades__:
+* [ActivityResultFacade](#activityresultfacade)
+* [ApplicationManagerFacade](#applicationmanagerfacade)
+* [BatteryManagerFacade](#batterymanagerfacade)
+* [BluetoothFacade](#bluetoothfacade)
+* [CameraFacade](#camerafacade)
+* [CommonIntentsFacade](#commonintentsfacade)
+* [ContactsFacade](#contactsfacade)
+* [EventFacade](#eventfacade)
+* [LocationFacade](#locationfacade)
+* [MediaPlayerFacade](#MediaPlayerFacade)
+* [MediaRecorderFacade](#mediarecorderfacade)
+* [PhoneFacade](#phonefacade)
+* [PreferencesFacade](#preferencesfacade)
+* [SensorManagerFacade](#sensormanagerfacade)
+* [SettingsFacade](#settingsfacade)
+* [SignalStrengthFacade](#signalstrengthfacade)
+* [SmsFacade](#smsfacade)
+* [SpeechRecognitionFacade](#speechrecognitionfacade)
+* [TextToSpeechFacade](#texttospeechfacade)
+* [ToneGeneratorFacade](#tonegeneratorfacade)
+* [UiFacade](#uifacade)
+* [WakeLockFacade](#wakelockfacade)
+* [WebCamFacade](#webcamfacade)
+* [WifiFacade](#wififacade)
+
 ## ActivityResultFacade ##
   * [setResultBoolean](#setresultboolean)
   * [setResultBooleanArray](#setresultbooleanarray)
@@ -128,7 +154,7 @@ _(Requires API Level 5)_
   * [stopEventDispatcher](#stopeventdispatcher)
   * [waitForEvent](#waitforevent)
 
-## LocationFacade ##
+## LocationFacade ## 
   * [geocode](#geocode)
   * [getLastKnownLocation](#getlastknownlocation)
   * [locationProviderEnabled](#locationproviderenabled)
@@ -187,7 +213,7 @@ _(Requires API Level 5)_
   * [prefGetValue](#prefgetvalue)
   * [prefPutValue](#prefputvalue)
 
-## SensorManagerFacade##
+## SensorManagerFacade ##
   * [readSensors](#readsensors)
   * [sensorsGetAccuracy](#sensorsgetaccuracy)
   * [sensorsGetLight](#sensorsgetlight)
